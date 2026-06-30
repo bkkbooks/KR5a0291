@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5a0291/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5a0291/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 先天金丹大道玄奧口訣
+  date: '2015-08-28 23:44:25.757503'
+  source:
+    repository: kanripo
+    path: KR5a0291
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0291_000-ZTDZ.yaml, hash: 'sha256:b96fec6679d36d9b9716df82239ddaa03530e0b2dd299218ac7faf3f03c74c19'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0291_000-ZTDZ.markers.yaml, hash: 'sha256:ae9121f2c020f2e9fb40a42859da796a7b07c8751b9de6112a92f3d3aa1d46f8'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0291_SJB_000-040965a
+    span:
+    - body
+    - 0
+    - 3359
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:4bcd2c05a0dfac004b02cb997723dd1232e77e37b41f6759cbdbd330069cc662
